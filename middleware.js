@@ -4,10 +4,10 @@
 // (2) the Bravo Simulator tool switched on for them in the HRX Hub. Both are checked against the HRX database.
 import { next } from '@vercel/functions';
 
-const SUPABASE_URL = 'https://lzyvzvongurgxcrgjoba.supabase.co';
+const SUPABASE_URL = 'https://cczxcofbjcpvkumclsyw.supabase.co';
 // Publishable key: it only identifies the project and is safe to keep in code.
-const SUPABASE_KEY = 'sb_publishable_DJH-ClD-5P78ghroMWCZKg_94XhR8Bo';
-const COOKIE = 'sb-lzyvzvongurgxcrgjoba-auth-token';
+const SUPABASE_KEY = 'sb_publishable_Z6t3nhJroIWea3x30I_eUA_8Fekz4-A';
+const COOKIE = 'sb-cczxcofbjcpvkumclsyw-auth-token';
 const TOOL = 'bravo-simulator';
 const HUB_LOGIN = 'https://hub.hrxops.com/login';
 const HUB_HOME = 'https://hub.hrxops.com/';
